@@ -391,7 +391,7 @@ formCadastrarUsuario.addEventListener("submit", async (evento) => {
 
         exibirMensagem(
             feedbackCadastroUsuario,
-            `Músico ${usuario.nome} cadastrado com sucesso!`,
+            `Músico(a) ${usuario.nome} cadastrado(a) com sucesso!`,
             "success"
         );
 
