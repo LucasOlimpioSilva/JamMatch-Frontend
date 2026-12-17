@@ -5,6 +5,25 @@ const API_URL = "http://127.0.0.1:5000";
 // USUÁRIOS
 // ==============================
 
+async function criarUsuario(dados) {
+    const response = await fetch(`${API_URL}/usuarios`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(dados)
+    });
+
+    const resultado = await response.json();
+
+    if (!response.ok) {
+        const mensagem = resultado.message || resultado.msg || resultado.detail;
+        throw new Error(mensagem || "Erro ao cadastrar usuário.");
+    }
+
+    return resultado;
+}
+
 async function buscarUsuarios(nome = "", instrumentoId = "") {
     const params = new URLSearchParams();
 
@@ -61,6 +80,25 @@ async function buscarInstrumentoPorId(id) {
 // ==============================
 // BANDAS
 // ==============================
+
+async function criarBanda(dados) {
+    const response = await fetch(`${API_URL}/bandas`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(dados)
+    });
+
+    if (!response.ok) {
+    const resultado = await response.json();
+    const mensagem = resultado.message || resultado.msg || resultado.detail;
+
+    throw new Error(mensagem || "Erro ao cadastrar banda.");
+    }
+
+    return await response.json();
+}
 
 async function buscarBandas(nome = "", instrumentoId = "") {
     const params = new URLSearchParams();
