@@ -32,7 +32,6 @@
         <!-- Navegação -->
         <nav class="mb-4">
             <a href="#usuarios" class="btn btn-outline-primary me-2">Usuários</a>
-            <a href="#instrumentos" class="btn btn-outline-primary me-2">Instrumentos</a>
             <a href="#bandas" class="btn btn-outline-primary me-2">Bandas</a>
             <a href="http://127.0.0.1:5000/" target="_blank" class="btn btn-outline-secondary">Documentação da API</a>
         </nav>
@@ -49,8 +48,10 @@
                 </div>
 
                 <div class="col-md-5">
-                    <label for="usuario-instrumento" class="form-label">ID do instrumento</label>
-                    <input type="number" id="usuario-instrumento" class="form-control" placeholder="Ex.: 10">
+                    <label for="usuario-instrumento" class="form-label">Instrumento</label>
+                    <select id="usuario-instrumento" class="form-select">
+                        <option value="">Todos os instrumentos</option>
+                    </select>
                 </div>
 
                 <div class="col-md-2 d-flex align-items-end">
@@ -69,42 +70,10 @@
                 </div>
             </form>
 
+            
+
             <div id="lista-usuarios" class="row g-3">
                 <!-- Cards de usuários serão inseridos pelo JavaScript -->
-            </div>
-        </section>
-
-        <hr>
-
-        <!-- Instrumentos -->
-        <section id="instrumentos" class="my-5">
-            <h2>Instrumentos</h2>
-            <p>Consulte os instrumentos disponíveis na plataforma.</p>
-
-            <form id="form-buscar-instrumentos" class="row g-3 mb-3">
-                <div class="col-md-10">
-                    <label for="instrumento-nome" class="form-label">Nome do instrumento</label>
-                    <input type="text" id="instrumento-nome" class="form-control" placeholder="Buscar por nome">
-                </div>
-
-                <div class="col-md-2 d-flex align-items-end">
-                    <button type="submit" class="btn btn-primary w-100">Buscar</button>
-                </div>
-            </form>
-
-            <form id="form-instrumento-id" class="row g-3 mb-4">
-                <div class="col-md-10">
-                    <label for="instrumento-id" class="form-label">Consultar instrumento por ID</label>
-                    <input type="number" id="instrumento-id" class="form-control" placeholder="ID do instrumento">
-                </div>
-
-                <div class="col-md-2 d-flex align-items-end">
-                    <button type="submit" class="btn btn-outline-primary w-100">Consultar</button>
-                </div>
-            </form>
-
-            <div id="lista-instrumentos" class="row g-3">
-                <!-- Cards de instrumentos serão inseridos pelo JavaScript -->
             </div>
         </section>
 
@@ -122,8 +91,10 @@
                 </div>
 
                 <div class="col-md-5">
-                    <label for="banda-instrumento" class="form-label">ID do instrumento</label>
-                    <input type="number" id="banda-instrumento" class="form-control" placeholder="Ex.: 10">
+                    <label for="banda-instrumento" class="form-label">Instrumento</label>
+                    <select id="banda-instrumento" class="form-select">
+                        <option value="">Todos os instrumentos</option>
+                    </select>
                 </div>
 
                 <div class="col-md-2 d-flex align-items-end">
